@@ -1,0 +1,898 @@
+[
+  {
+    "word": "胷",
+    "oldword": "胷",
+    "strokes": "12",
+    "pinyin": "bān",
+    "radicals": "肉"
+  },
+  {
+    "word": "脃",
+    "oldword": "脃",
+    "strokes": "12",
+    "pinyin": "bì",
+    "radicals": "肉"
+  },
+  {
+    "word": "脿",
+    "oldword": "脿",
+    "strokes": "14",
+    "pinyin": "biāo",
+    "radicals": "肉"
+  },
+  {
+    "word": "胉",
+    "oldword": "胉",
+    "strokes": "11",
+    "pinyin": "bó",
+    "radicals": "肉"
+  },
+  {
+    "word": "胔",
+    "oldword": "胔",
+    "strokes": "11",
+    "pinyin": "cào",
+    "radicals": "肉"
+  },
+  {
+    "word": "膥",
+    "oldword": "膥",
+    "strokes": "18",
+    "pinyin": "cēn",
+    "radicals": "肉"
+  },
+  {
+    "word": "胮",
+    "oldword": "胮",
+    "strokes": "12",
+    "pinyin": "chā",
+    "radicals": "肉"
+  },
+  {
+    "word": "脠",
+    "oldword": "脠",
+    "strokes": "13",
+    "pinyin": "chān",
+    "radicals": "肉"
+  },
+  {
+    "word": "膕",
+    "oldword": "膕",
+    "strokes": "17",
+    "pinyin": "chì",
+    "radicals": "肉"
+  },
+  {
+    "word": "胣",
+    "oldword": "胣",
+    "strokes": "11",
+    "pinyin": "chǐ",
+    "radicals": "肉"
+  },
+  {
+    "word": "胠",
+    "oldword": "胠",
+    "strokes": "11",
+    "pinyin": "chǐ",
+    "radicals": "肉"
+  },
+  {
+    "word": "臅",
+    "oldword": "臅",
+    "strokes": "19",
+    "pinyin": "chù",
+    "radicals": "肉"
+  },
+  {
+    "word": "膵",
+    "oldword": "膵",
+    "strokes": "18",
+    "pinyin": "cuì",
+    "radicals": "肉"
+  },
+  {
+    "word": "膬",
+    "oldword": "膬",
+    "strokes": "18",
+    "pinyin": "cuì",
+    "radicals": "肉"
+  },
+  {
+    "word": "臎",
+    "oldword": "臎",
+    "strokes": "20",
+    "pinyin": "cuì",
+    "radicals": "肉"
+  },
+  {
+    "word": "膃",
+    "oldword": "膃",
+    "strokes": "16",
+    "pinyin": "dàn",
+    "radicals": "肉"
+  },
+  {
+    "word": "膙",
+    "oldword": "膙",
+    "strokes": "17",
+    "pinyin": "dì",
+    "radicals": "肉"
+  },
+  {
+    "word": "膆",
+    "oldword": "膆",
+    "strokes": "16",
+    "pinyin": "diàn",
+    "radicals": "肉"
+  },
+  {
+    "word": "胅",
+    "oldword": "胅",
+    "strokes": "11",
+    "pinyin": "dié",
+    "radicals": "肉"
+  },
+  {
+    "word": "脰",
+    "oldword": "脰",
+    "strokes": "13",
+    "pinyin": "dòu",
+    "radicals": "肉"
+  },
+  {
+    "word": "腶",
+    "oldword": "腶",
+    "strokes": "15",
+    "pinyin": "duàn",
+    "radicals": "肉"
+  },
+  {
+    "word": "膔",
+    "oldword": "膔",
+    "strokes": "17",
+    "pinyin": "dùn",
+    "radicals": "肉"
+  },
+  {
+    "word": "腯",
+    "oldword": "腯",
+    "strokes": "15",
+    "pinyin": "dùn",
+    "radicals": "肉"
+  },
+  {
+    "word": "胹",
+    "oldword": "胹",
+    "strokes": "12",
+    "pinyin": "ér",
+    "radicals": "肉"
+  },
+  {
+    "word": "胏",
+    "oldword": "胏",
+    "strokes": "11",
+    "pinyin": "fèi",
+    "radicals": "肉"
+  },
+  {
+    "word": "膹",
+    "oldword": "膹",
+    "strokes": "19",
+    "pinyin": "fèn",
+    "radicals": "肉"
+  },
+  {
+    "word": "腐",
+    "oldword": "腐",
+    "strokes": "14",
+    "pinyin": "fǔ",
+    "radicals": "肉"
+  },
+  {
+    "word": "脵",
+    "oldword": "脵",
+    "strokes": "13",
+    "pinyin": "ɡǔ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膎",
+    "oldword": "膎",
+    "strokes": "16",
+    "pinyin": "ɡuó",
+    "radicals": "肉"
+  },
+  {
+    "word": "胻",
+    "oldword": "胻",
+    "strokes": "12",
+    "pinyin": "hénɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "脝",
+    "oldword": "脝",
+    "strokes": "13",
+    "pinyin": "hēnɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "胟",
+    "oldword": "胟",
+    "strokes": "11",
+    "pinyin": "huàn",
+    "radicals": "肉"
+  },
+  {
+    "word": "膌",
+    "oldword": "膌",
+    "strokes": "16",
+    "pinyin": "jí",
+    "radicals": "肉"
+  },
+  {
+    "word": "脥",
+    "oldword": "脥",
+    "strokes": "13",
+    "pinyin": "jiá",
+    "radicals": "肉"
+  },
+  {
+    "word": "腵",
+    "oldword": "腵",
+    "strokes": "15",
+    "pinyin": "jiā",
+    "radicals": "肉"
+  },
+  {
+    "word": "膙",
+    "oldword": "膙",
+    "strokes": "17",
+    "pinyin": "jiǎnɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膲",
+    "oldword": "膲",
+    "strokes": "18",
+    "pinyin": "jiāo",
+    "radicals": "肉"
+  },
+  {
+    "word": "脻",
+    "oldword": "脻",
+    "strokes": "14",
+    "pinyin": "jiē",
+    "radicals": "肉"
+  },
+  {
+    "word": "臄",
+    "oldword": "臄",
+    "strokes": "19",
+    "pinyin": "jū",
+    "radicals": "肉"
+  },
+  {
+    "word": "膋",
+    "oldword": "膋",
+    "strokes": "16",
+    "pinyin": "jū",
+    "radicals": "肉"
+  },
+  {
+    "word": "臇",
+    "oldword": "臇",
+    "strokes": "19",
+    "pinyin": "juǎn",
+    "radicals": "肉"
+  },
+  {
+    "word": "脧",
+    "oldword": "脧",
+    "strokes": "13",
+    "pinyin": "juān",
+    "radicals": "肉"
+  },
+  {
+    "word": "胢",
+    "oldword": "胢",
+    "strokes": "11",
+    "pinyin": "kē",
+    "radicals": "肉"
+  },
+  {
+    "word": "肻",
+    "oldword": "肻",
+    "strokes": "10",
+    "pinyin": "kěn",
+    "radicals": "肉"
+  },
+  {
+    "word": "臈",
+    "oldword": "臈",
+    "strokes": "19",
+    "pinyin": "là",
+    "radicals": "肉"
+  },
+  {
+    "word": "脼",
+    "oldword": "脼",
+    "strokes": "14",
+    "pinyin": "lǎnɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "腷",
+    "oldword": "腷",
+    "strokes": "15",
+    "pinyin": "lěi",
+    "radicals": "肉"
+  },
+  {
+    "word": "脷",
+    "oldword": "脷",
+    "strokes": "13",
+    "pinyin": "lì",
+    "radicals": "肉"
+  },
+  {
+    "word": "膋",
+    "oldword": "膋",
+    "strokes": "16",
+    "pinyin": "liáo",
+    "radicals": "肉"
+  },
+  {
+    "word": "膫",
+    "oldword": "膫",
+    "strokes": "18",
+    "pinyin": "liáo",
+    "radicals": "肉"
+  },
+  {
+    "word": "膢",
+    "oldword": "膢",
+    "strokes": "17",
+    "pinyin": "lóu",
+    "radicals": "肉"
+  },
+  {
+    "word": "膟",
+    "oldword": "膟",
+    "strokes": "17",
+    "pinyin": "lù",
+    "radicals": "肉"
+  },
+  {
+    "word": "膐",
+    "oldword": "膐",
+    "strokes": "16",
+    "pinyin": "lǚ",
+    "radicals": "肉"
+  },
+  {
+    "word": "脔",
+    "oldword": "舕",
+    "strokes": "12",
+    "pinyin": "luán",
+    "radicals": "肉"
+  },
+  {
+    "word": "腀",
+    "oldword": "腀",
+    "strokes": "14",
+    "pinyin": "lún",
+    "radicals": "肉"
+  },
+  {
+    "word": "脄",
+    "oldword": "脄",
+    "strokes": "12",
+    "pinyin": "méi",
+    "radicals": "肉"
+  },
+  {
+    "word": "脢",
+    "oldword": "脢",
+    "strokes": "13",
+    "pinyin": "méi",
+    "radicals": "肉"
+  },
+  {
+    "word": "膒",
+    "oldword": "膒",
+    "strokes": "17",
+    "pinyin": "méi",
+    "radicals": "肉"
+  },
+  {
+    "word": "胟",
+    "oldword": "胟",
+    "strokes": "11",
+    "pinyin": "mǔ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膅",
+    "oldword": "膅",
+    "strokes": "16",
+    "pinyin": "nái",
+    "radicals": "肉"
+  },
+  {
+    "word": "脳",
+    "oldword": "脳",
+    "strokes": "13",
+    "pinyin": "nǎo",
+    "radicals": "肉"
+  },
+  {
+    "word": "膄",
+    "oldword": "膄",
+    "strokes": "16",
+    "pinyin": "něi",
+    "radicals": "肉"
+  },
+  {
+    "word": "膓",
+    "oldword": "膓",
+    "strokes": "17",
+    "pinyin": "ní",
+    "radicals": "肉"
+  },
+  {
+    "word": "胒",
+    "oldword": "胒",
+    "strokes": "11",
+    "pinyin": "nì",
+    "radicals": "肉"
+  },
+  {
+    "word": "脌",
+    "oldword": "脌",
+    "strokes": "12",
+    "pinyin": "nīn",
+    "radicals": "肉"
+  },
+  {
+    "word": "胬",
+    "oldword": "胬",
+    "strokes": "11",
+    "pinyin": "nǔ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膗",
+    "oldword": "膗",
+    "strokes": "17",
+    "pinyin": "ǒu",
+    "radicals": "肉"
+  },
+  {
+    "word": "膒",
+    "oldword": "膒",
+    "strokes": "17",
+    "pinyin": "ōu",
+    "radicals": "肉"
+  },
+  {
+    "word": "膰",
+    "oldword": "膰",
+    "strokes": "18",
+    "pinyin": "pán",
+    "radicals": "肉"
+  },
+  {
+    "word": "胻",
+    "oldword": "胻",
+    "strokes": "12",
+    "pinyin": "pānɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膖",
+    "oldword": "膖",
+    "strokes": "17",
+    "pinyin": "pānɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "胮",
+    "oldword": "胮",
+    "strokes": "12",
+    "pinyin": "pānɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "胓",
+    "oldword": "胓",
+    "strokes": "11",
+    "pinyin": "pēnɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膍",
+    "oldword": "膍",
+    "strokes": "16",
+    "pinyin": "pí",
+    "radicals": "肉"
+  },
+  {
+    "word": "膍",
+    "oldword": "膍",
+    "strokes": "16",
+    "pinyin": "pí",
+    "radicals": "肉"
+  },
+  {
+    "word": "脴",
+    "oldword": "脴",
+    "strokes": "13",
+    "pinyin": "pǐ",
+    "radicals": "肉"
+  },
+  {
+    "word": "腶",
+    "oldword": "腶",
+    "strokes": "15",
+    "pinyin": "pián",
+    "radicals": "肉"
+  },
+  {
+    "word": "脁",
+    "oldword": "脁",
+    "strokes": "12",
+    "pinyin": "qí",
+    "radicals": "肉"
+  },
+  {
+    "word": "胒",
+    "oldword": "胒",
+    "strokes": "11",
+    "pinyin": "qiú",
+    "radicals": "肉"
+  },
+  {
+    "word": "胊",
+    "oldword": "胊",
+    "strokes": "11",
+    "pinyin": "qú",
+    "radicals": "肉"
+  },
+  {
+    "word": "胠",
+    "oldword": "胠",
+    "strokes": "11",
+    "pinyin": "qū",
+    "radicals": "肉"
+  },
+  {
+    "word": "腸",
+    "oldword": "腸",
+    "strokes": "15",
+    "pinyin": "quān",
+    "radicals": "肉"
+  },
+  {
+    "word": "胿",
+    "oldword": "胿",
+    "strokes": "12",
+    "pinyin": "rán",
+    "radicals": "肉"
+  },
+  {
+    "word": "胢",
+    "oldword": "胢",
+    "strokes": "11",
+    "pinyin": "rèn",
+    "radicals": "肉"
+  },
+  {
+    "word": "腬",
+    "oldword": "腬",
+    "strokes": "15",
+    "pinyin": "róu",
+    "radicals": "肉"
+  },
+  {
+    "word": "肉",
+    "oldword": "肉",
+    "strokes": "6",
+    "pinyin": "ròu",
+    "radicals": "肉"
+  },
+  {
+    "word": "胣",
+    "oldword": "胣",
+    "strokes": "11",
+    "pinyin": "rǔ",
+    "radicals": "肉"
+  },
+  {
+    "word": "脤",
+    "oldword": "脤",
+    "strokes": "13",
+    "pinyin": "shèn",
+    "radicals": "肉"
+  },
+  {
+    "word": "膄",
+    "oldword": "膄",
+    "strokes": "16",
+    "pinyin": "shòu",
+    "radicals": "肉"
+  },
+  {
+    "word": "膟",
+    "oldword": "膟",
+    "strokes": "17",
+    "pinyin": "shuàn",
+    "radicals": "肉"
+  },
+  {
+    "word": "脽",
+    "oldword": "脽",
+    "strokes": "14",
+    "pinyin": "shuí",
+    "radicals": "肉"
+  },
+  {
+    "word": "胋",
+    "oldword": "胋",
+    "strokes": "11",
+    "pinyin": "sì",
+    "radicals": "肉"
+  },
+  {
+    "word": "膆",
+    "oldword": "膆",
+    "strokes": "16",
+    "pinyin": "sù",
+    "radicals": "肉"
+  },
+  {
+    "word": "膅",
+    "oldword": "膅",
+    "strokes": "16",
+    "pinyin": "tánɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "幐",
+    "oldword": "幐",
+    "strokes": "15",
+    "pinyin": "ténɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膯",
+    "oldword": "膯",
+    "strokes": "18",
+    "pinyin": "tēnɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "胋",
+    "oldword": "胋",
+    "strokes": "11",
+    "pinyin": "tián",
+    "radicals": "肉"
+  },
+  {
+    "word": "脁",
+    "oldword": "脁",
+    "strokes": "12",
+    "pinyin": "tiǎo",
+    "radicals": "肉"
+  },
+  {
+    "word": "脡",
+    "oldword": "脡",
+    "strokes": "13",
+    "pinyin": "tǐnɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膧",
+    "oldword": "膧",
+    "strokes": "18",
+    "pinyin": "tónɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膸",
+    "oldword": "膸",
+    "strokes": "19",
+    "pinyin": "wěi",
+    "radicals": "肉"
+  },
+  {
+    "word": "腲",
+    "oldword": "腲",
+    "strokes": "15",
+    "pinyin": "wěi",
+    "radicals": "肉"
+  },
+  {
+    "word": "脗",
+    "oldword": "脗",
+    "strokes": "13",
+    "pinyin": "wěn",
+    "radicals": "肉"
+  },
+  {
+    "word": "膐",
+    "oldword": "膐",
+    "strokes": "16",
+    "pinyin": "wò",
+    "radicals": "肉"
+  },
+  {
+    "word": "肹",
+    "oldword": "肹",
+    "strokes": "10",
+    "pinyin": "xī",
+    "radicals": "肉"
+  },
+  {
+    "word": "胘",
+    "oldword": "胘",
+    "strokes": "11",
+    "pinyin": "xián",
+    "radicals": "肉"
+  },
+  {
+    "word": "臔",
+    "oldword": "臔",
+    "strokes": "21",
+    "pinyin": "xiàn",
+    "radicals": "肉"
+  },
+  {
+    "word": "膷",
+    "oldword": "膷",
+    "strokes": "19",
+    "pinyin": "xiānɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膮",
+    "oldword": "膮",
+    "strokes": "18",
+    "pinyin": "xiāo",
+    "radicals": "肉"
+  },
+  {
+    "word": "脋",
+    "oldword": "脋",
+    "strokes": "12",
+    "pinyin": "xié",
+    "radicals": "肉"
+  },
+  {
+    "word": "膎",
+    "oldword": "膎",
+    "strokes": "16",
+    "pinyin": "xié",
+    "radicals": "肉"
+  },
+  {
+    "word": "脙",
+    "oldword": "脙",
+    "strokes": "13",
+    "pinyin": "xiū",
+    "radicals": "肉"
+  },
+  {
+    "word": "臐",
+    "oldword": "臐",
+    "strokes": "20",
+    "pinyin": "xūn",
+    "radicals": "肉"
+  },
+  {
+    "word": "胦",
+    "oldword": "胦",
+    "strokes": "11",
+    "pinyin": "yānɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膉",
+    "oldword": "膉",
+    "strokes": "16",
+    "pinyin": "yì",
+    "radicals": "肉"
+  },
+  {
+    "word": "胑",
+    "oldword": "胑",
+    "strokes": "11",
+    "pinyin": "yǐ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膡",
+    "oldword": "膡",
+    "strokes": "17",
+    "pinyin": "yìnɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "脜",
+    "oldword": "脜",
+    "strokes": "13",
+    "pinyin": "yǒu",
+    "radicals": "肉"
+  },
+  {
+    "word": "胦",
+    "oldword": "胦",
+    "strokes": "11",
+    "pinyin": "yuàn",
+    "radicals": "肉"
+  },
+  {
+    "word": "臓",
+    "oldword": "臓",
+    "strokes": "20",
+    "pinyin": "zànɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "胊",
+    "oldword": "胊",
+    "strokes": "11",
+    "pinyin": "zhào",
+    "radicals": "肉"
+  },
+  {
+    "word": "脀",
+    "oldword": "脀",
+    "strokes": "12",
+    "pinyin": "zhēnɡ",
+    "radicals": "肉"
+  },
+  {
+    "word": "膱",
+    "oldword": "膱",
+    "strokes": "18",
+    "pinyin": "zhí",
+    "radicals": "肉"
+  },
+  {
+    "word": "胑",
+    "oldword": "胑",
+    "strokes": "11",
+    "pinyin": "zhī",
+    "radicals": "肉"
+  },
+  {
+    "word": "膼",
+    "oldword": "膼",
+    "strokes": "19",
+    "pinyin": "zhuā",
+    "radicals": "肉"
+  },
+  {
+    "word": "膇",
+    "oldword": "膇",
+    "strokes": "16",
+    "pinyin": "zhuì",
+    "radicals": "肉"
+  },
+  {
+    "word": "膉",
+    "oldword": "膉",
+    "strokes": "16",
+    "pinyin": "zhuì",
+    "radicals": "肉"
+  },
+  {
+    "word": "胾",
+    "oldword": "胾",
+    "strokes": "12",
+    "pinyin": "zì",
+    "radicals": "肉"
+  }
+]

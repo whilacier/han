@@ -1,0 +1,709 @@
+[
+  {
+    "word": "窎",
+    "oldword": "窎",
+    "strokes": "10",
+    "pinyin": "diào",
+    "radicals": "穴"
+  },
+  {
+    "word": "鸟",
+    "oldword": "鴅",
+    "strokes": "11",
+    "pinyin": "niǎo",
+    "radicals": "鸟"
+  },
+  {
+    "word": "茑",
+    "oldword": "蔦",
+    "strokes": "11",
+    "pinyin": "niǎo",
+    "radicals": "艹"
+  },
+  {
+    "word": "鸡",
+    "oldword": "鶏",
+    "strokes": "13",
+    "pinyin": "jī",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸠",
+    "oldword": "鴉",
+    "strokes": "13",
+    "pinyin": "jiū",
+    "radicals": "鸟"
+  },
+  {
+    "word": "莺",
+    "oldword": "鴬",
+    "strokes": "13",
+    "pinyin": "yīnɡ",
+    "radicals": "艹"
+  },
+  {
+    "word": "鸣",
+    "oldword": "鴔",
+    "strokes": "14",
+    "pinyin": "mínɡ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸤",
+    "oldword": "鸤",
+    "strokes": "14",
+    "pinyin": "shī",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鸢",
+    "oldword": "鴖",
+    "strokes": "14",
+    "pinyin": "yuān",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸨",
+    "oldword": "鴇",
+    "strokes": "15",
+    "pinyin": "bǎo",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸥",
+    "oldword": "鷗",
+    "strokes": "15",
+    "pinyin": "ōu",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸧",
+    "oldword": "鷌",
+    "strokes": "15",
+    "pinyin": "qiānɡ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸦",
+    "oldword": "鴉",
+    "strokes": "15",
+    "pinyin": "yā",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸩",
+    "oldword": "鴆",
+    "strokes": "15",
+    "pinyin": "zhèn",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸱",
+    "oldword": "鴟",
+    "strokes": "16",
+    "pinyin": "chī",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸫",
+    "oldword": "鶇",
+    "strokes": "16",
+    "pinyin": "dōnɡ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸪",
+    "oldword": "鴣",
+    "strokes": "16",
+    "pinyin": "ɡū",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸰",
+    "oldword": "鸰",
+    "strokes": "16",
+    "pinyin": "línɡ",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鸬",
+    "oldword": "鹯",
+    "strokes": "16",
+    "pinyin": "lú",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸲",
+    "oldword": "鴝",
+    "strokes": "16",
+    "pinyin": "qú",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸶",
+    "oldword": "鷥",
+    "strokes": "16",
+    "pinyin": "sī",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸵",
+    "oldword": "鴕",
+    "strokes": "16",
+    "pinyin": "tuó",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸮",
+    "oldword": "鸮",
+    "strokes": "16",
+    "pinyin": "xiāo",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鸴",
+    "oldword": "鸴",
+    "strokes": "16",
+    "pinyin": "xué",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鸭",
+    "oldword": "鴨",
+    "strokes": "16",
+    "pinyin": "yā",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸯",
+    "oldword": "鴦",
+    "strokes": "16",
+    "pinyin": "yānɡ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸳",
+    "oldword": "鴛",
+    "strokes": "16",
+    "pinyin": "yuān",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸸",
+    "oldword": "鴯",
+    "strokes": "17",
+    "pinyin": "ér",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸽",
+    "oldword": "鴿",
+    "strokes": "17",
+    "pinyin": "ɡē",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸹",
+    "oldword": "鴰",
+    "strokes": "17",
+    "pinyin": "ɡuā",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸻",
+    "oldword": "鸻",
+    "strokes": "17",
+    "pinyin": "hénɡ",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鸿",
+    "oldword": "鴻",
+    "strokes": "17",
+    "pinyin": "hónɡ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸻",
+    "oldword": "鸻",
+    "strokes": "17",
+    "pinyin": "jī",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鸾",
+    "oldword": "鸞",
+    "strokes": "17",
+    "pinyin": "luán",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸺",
+    "oldword": "鵂",
+    "strokes": "17",
+    "pinyin": "xiū",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鸼",
+    "oldword": "鸼",
+    "strokes": "17",
+    "pinyin": "zé",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鸷",
+    "oldword": "鷙",
+    "strokes": "17",
+    "pinyin": "zhì",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹁",
+    "oldword": "鵳",
+    "strokes": "18",
+    "pinyin": "bó",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹅",
+    "oldword": "鵽",
+    "strokes": "18",
+    "pinyin": "é",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹄",
+    "oldword": "鵠",
+    "strokes": "18",
+    "pinyin": "hú",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹃",
+    "oldword": "鵱",
+    "strokes": "18",
+    "pinyin": "juān",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹂",
+    "oldword": "鹺",
+    "strokes": "18",
+    "pinyin": "lí",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹈",
+    "oldword": "鵼",
+    "strokes": "18",
+    "pinyin": "tí",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹀",
+    "oldword": "鹀",
+    "strokes": "18",
+    "pinyin": "wú",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹇",
+    "oldword": "鷳",
+    "strokes": "18",
+    "pinyin": "xián",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹀",
+    "oldword": "鹀",
+    "strokes": "18",
+    "pinyin": "yú",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹆",
+    "oldword": "鵲",
+    "strokes": "18",
+    "pinyin": "yù",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹌",
+    "oldword": "鵪",
+    "strokes": "19",
+    "pinyin": "ān",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹎",
+    "oldword": "鵯",
+    "strokes": "19",
+    "pinyin": "bēi",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹓",
+    "oldword": "鹓",
+    "strokes": "19",
+    "pinyin": "bì",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹑",
+    "oldword": "鶉",
+    "strokes": "19",
+    "pinyin": "chún",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹒",
+    "oldword": "鹒",
+    "strokes": "19",
+    "pinyin": "ɡēnɡ",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹍",
+    "oldword": "鹍",
+    "strokes": "19",
+    "pinyin": "kūn",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹋",
+    "oldword": "鶓",
+    "strokes": "19",
+    "pinyin": "miáo",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹔",
+    "oldword": "鹔",
+    "strokes": "19",
+    "pinyin": "nínɡ",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹏",
+    "oldword": "鵬",
+    "strokes": "19",
+    "pinyin": "pénɡ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹐",
+    "oldword": "鹐",
+    "strokes": "19",
+    "pinyin": "qiān",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹊",
+    "oldword": "鵲",
+    "strokes": "19",
+    "pinyin": "què",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹔",
+    "oldword": "鹔",
+    "strokes": "19",
+    "pinyin": "sù",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹉",
+    "oldword": "鵡",
+    "strokes": "19",
+    "pinyin": "wǔ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹒",
+    "oldword": "鹒",
+    "strokes": "19",
+    "pinyin": "yánɡ",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹐",
+    "oldword": "鹐",
+    "strokes": "19",
+    "pinyin": "yè",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹓",
+    "oldword": "鹓",
+    "strokes": "19",
+    "pinyin": "yuān",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹚",
+    "oldword": "鷀",
+    "strokes": "20",
+    "pinyin": "cí",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹗",
+    "oldword": "鶚",
+    "strokes": "20",
+    "pinyin": "è",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹖",
+    "oldword": "鹖",
+    "strokes": "20",
+    "pinyin": "hé",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹕",
+    "oldword": "鹕",
+    "strokes": "20",
+    "pinyin": "hú",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹛",
+    "oldword": "鷅",
+    "strokes": "20",
+    "pinyin": "méi",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹙",
+    "oldword": "鹙",
+    "strokes": "20",
+    "pinyin": "mí",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹙",
+    "oldword": "鹙",
+    "strokes": "20",
+    "pinyin": "qiū",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹜",
+    "oldword": "騖",
+    "strokes": "20",
+    "pinyin": "wù",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹠",
+    "oldword": "鹠",
+    "strokes": "21",
+    "pinyin": "dí",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹘",
+    "oldword": "鷛",
+    "strokes": "21",
+    "pinyin": "ɡǔ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹤",
+    "oldword": "鷔",
+    "strokes": "21",
+    "pinyin": "hè",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹡",
+    "oldword": "鹡",
+    "strokes": "21",
+    "pinyin": "jí",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹣",
+    "oldword": "鷜",
+    "strokes": "21",
+    "pinyin": "jiān",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹠",
+    "oldword": "鹠",
+    "strokes": "21",
+    "pinyin": "liú",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹟",
+    "oldword": "鹟",
+    "strokes": "21",
+    "pinyin": "wēnɡ",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹞",
+    "oldword": "鷂",
+    "strokes": "21",
+    "pinyin": "yào",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹝",
+    "oldword": "鹝",
+    "strokes": "21",
+    "pinyin": "yì",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹢",
+    "oldword": "鹢",
+    "strokes": "21",
+    "pinyin": "yì",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹢",
+    "oldword": "鹢",
+    "strokes": "21",
+    "pinyin": "yù",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹡",
+    "oldword": "鹡",
+    "strokes": "21",
+    "pinyin": "yuè",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹥",
+    "oldword": "鹥",
+    "strokes": "22",
+    "pinyin": "lěi",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹨",
+    "oldword": "鷚",
+    "strokes": "22",
+    "pinyin": "liù",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹦",
+    "oldword": "鹷",
+    "strokes": "22",
+    "pinyin": "yīnɡ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹧",
+    "oldword": "鷓",
+    "strokes": "22",
+    "pinyin": "zhè",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹪",
+    "oldword": "鷦",
+    "strokes": "23",
+    "pinyin": "jiāo",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹫",
+    "oldword": "鷲",
+    "strokes": "23",
+    "pinyin": "jiù",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹩",
+    "oldword": "鷯",
+    "strokes": "23",
+    "pinyin": "liáo",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹬",
+    "oldword": "鷸",
+    "strokes": "23",
+    "pinyin": "yù",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹮",
+    "oldword": "鹮",
+    "strokes": "24",
+    "pinyin": "bǔ",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹮",
+    "oldword": "鹮",
+    "strokes": "24",
+    "pinyin": "huán",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹭",
+    "oldword": "鷺",
+    "strokes": "24",
+    "pinyin": "lù",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹰",
+    "oldword": "鹰",
+    "strokes": "24",
+    "pinyin": "yīnɡ",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹯",
+    "oldword": "鹯",
+    "strokes": "24",
+    "pinyin": "zhān",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹲",
+    "oldword": "鹲",
+    "strokes": "25",
+    "pinyin": "hè",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹱",
+    "oldword": "鷛",
+    "strokes": "25",
+    "pinyin": "hù",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹲",
+    "oldword": "鹲",
+    "strokes": "25",
+    "pinyin": "mánɡ",
+    "radicals": "鳥"
+  },
+  {
+    "word": "鹳",
+    "oldword": "鹸",
+    "strokes": "28",
+    "pinyin": "ɡuàn",
+    "radicals": "鸟"
+  },
+  {
+    "word": "鹴",
+    "oldword": "鹴",
+    "strokes": "28",
+    "pinyin": "lónɡ",
+    "radicals": "鳥"
+  }
+]

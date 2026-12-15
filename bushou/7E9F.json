@@ -1,0 +1,975 @@
+[
+  {
+    "word": "绊",
+    "oldword": "給",
+    "strokes": "11",
+    "pinyin": "bàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "绑",
+    "oldword": "綁",
+    "strokes": "12",
+    "pinyin": "bǎnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "绷",
+    "oldword": "緓",
+    "strokes": "14",
+    "pinyin": "bēnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缏",
+    "oldword": "緶",
+    "strokes": "15",
+    "pinyin": "biàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "编",
+    "oldword": "編",
+    "strokes": "15",
+    "pinyin": "biān",
+    "radicals": "纟"
+  },
+  {
+    "word": "缤",
+    "oldword": "繽",
+    "strokes": "16",
+    "pinyin": "bīn",
+    "radicals": "纟"
+  },
+  {
+    "word": "缠",
+    "oldword": "纏",
+    "strokes": "16",
+    "pinyin": "chán",
+    "radicals": "纟"
+  },
+  {
+    "word": "绸",
+    "oldword": "緄",
+    "strokes": "14",
+    "pinyin": "chóu",
+    "radicals": "纟"
+  },
+  {
+    "word": "绌",
+    "oldword": "絠",
+    "strokes": "11",
+    "pinyin": "chù",
+    "radicals": "纟"
+  },
+  {
+    "word": "纯",
+    "oldword": "純",
+    "strokes": "10",
+    "pinyin": "chún",
+    "radicals": "纟"
+  },
+  {
+    "word": "绰",
+    "oldword": "綽",
+    "strokes": "14",
+    "pinyin": "chuō",
+    "radicals": "纟"
+  },
+  {
+    "word": "绐",
+    "oldword": "絟",
+    "strokes": "11",
+    "pinyin": "dài",
+    "radicals": "纟"
+  },
+  {
+    "word": "缔",
+    "oldword": "締",
+    "strokes": "15",
+    "pinyin": "dì",
+    "radicals": "纟"
+  },
+  {
+    "word": "缎",
+    "oldword": "緞",
+    "strokes": "15",
+    "pinyin": "duàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "纺",
+    "oldword": "紡",
+    "strokes": "10",
+    "pinyin": "fǎnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "绯",
+    "oldword": "緋",
+    "strokes": "14",
+    "pinyin": "fēi",
+    "radicals": "纟"
+  },
+  {
+    "word": "纷",
+    "oldword": "紛",
+    "strokes": "10",
+    "pinyin": "fēn",
+    "radicals": "纟"
+  },
+  {
+    "word": "缝",
+    "oldword": "縫",
+    "strokes": "16",
+    "pinyin": "fénɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "绂",
+    "oldword": "紱",
+    "strokes": "11",
+    "pinyin": "fú",
+    "radicals": "纟"
+  },
+  {
+    "word": "绋",
+    "oldword": "絜",
+    "strokes": "11",
+    "pinyin": "fú",
+    "radicals": "纟"
+  },
+  {
+    "word": "缚",
+    "oldword": "縛",
+    "strokes": "16",
+    "pinyin": "fù",
+    "radicals": "纟"
+  },
+  {
+    "word": "绀",
+    "oldword": "絚",
+    "strokes": "11",
+    "pinyin": "ɡàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "纲",
+    "oldword": "緑",
+    "strokes": "10",
+    "pinyin": "ɡānɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缟",
+    "oldword": "缟",
+    "strokes": "16",
+    "pinyin": "ɡǎo",
+    "radicals": "纟"
+  },
+  {
+    "word": "纥",
+    "oldword": "紇",
+    "strokes": "9",
+    "pinyin": "ɡē",
+    "radicals": "纟"
+  },
+  {
+    "word": "给",
+    "oldword": "給",
+    "strokes": "12",
+    "pinyin": "ɡěi",
+    "radicals": "纟"
+  },
+  {
+    "word": "绠",
+    "oldword": "绠",
+    "strokes": "13",
+    "pinyin": "ɡěnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缑",
+    "oldword": "緱",
+    "strokes": "15",
+    "pinyin": "ɡōu",
+    "radicals": "纟"
+  },
+  {
+    "word": "绲",
+    "oldword": "绲",
+    "strokes": "14",
+    "pinyin": "ɡǔn",
+    "radicals": "纟"
+  },
+  {
+    "word": "绗",
+    "oldword": "絯",
+    "strokes": "12",
+    "pinyin": "hánɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "红",
+    "oldword": "紅",
+    "strokes": "9",
+    "pinyin": "hónɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缳",
+    "oldword": "纐",
+    "strokes": "19",
+    "pinyin": "huán",
+    "radicals": "纟"
+  },
+  {
+    "word": "缓",
+    "oldword": "緩",
+    "strokes": "15",
+    "pinyin": "huǎn",
+    "radicals": "纟"
+  },
+  {
+    "word": "缋",
+    "oldword": "纃",
+    "strokes": "15",
+    "pinyin": "huì",
+    "radicals": "纟"
+  },
+  {
+    "word": "绘",
+    "oldword": "纋",
+    "strokes": "12",
+    "pinyin": "huì",
+    "radicals": "纟"
+  },
+  {
+    "word": "级",
+    "oldword": "級",
+    "strokes": "9",
+    "pinyin": "jí",
+    "radicals": "纟"
+  },
+  {
+    "word": "继",
+    "oldword": "繼",
+    "strokes": "13",
+    "pinyin": "jì",
+    "radicals": "纟"
+  },
+  {
+    "word": "纪",
+    "oldword": "紀",
+    "strokes": "9",
+    "pinyin": "jì",
+    "radicals": "纟"
+  },
+  {
+    "word": "绩",
+    "oldword": "績",
+    "strokes": "14",
+    "pinyin": "jì",
+    "radicals": "纟"
+  },
+  {
+    "word": "缉",
+    "oldword": "緝",
+    "strokes": "15",
+    "pinyin": "jī",
+    "radicals": "纟"
+  },
+  {
+    "word": "缄",
+    "oldword": "缄",
+    "strokes": "15",
+    "pinyin": "jiān",
+    "radicals": "纟"
+  },
+  {
+    "word": "缣",
+    "oldword": "縱",
+    "strokes": "16",
+    "pinyin": "jiān",
+    "radicals": "纟"
+  },
+  {
+    "word": "绛",
+    "oldword": "絳",
+    "strokes": "12",
+    "pinyin": "jiànɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缰",
+    "oldword": "纏",
+    "strokes": "19",
+    "pinyin": "jiānɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缴",
+    "oldword": "纔",
+    "strokes": "19",
+    "pinyin": "jiǎo",
+    "radicals": "纟"
+  },
+  {
+    "word": "绞",
+    "oldword": "絞",
+    "strokes": "12",
+    "pinyin": "jiǎo",
+    "radicals": "纟"
+  },
+  {
+    "word": "结",
+    "oldword": "統",
+    "strokes": "12",
+    "pinyin": "jié",
+    "radicals": "纟"
+  },
+  {
+    "word": "缙",
+    "oldword": "縩",
+    "strokes": "16",
+    "pinyin": "jìn",
+    "radicals": "纟"
+  },
+  {
+    "word": "经",
+    "oldword": "經",
+    "strokes": "11",
+    "pinyin": "jīnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "纠",
+    "oldword": "糾",
+    "strokes": "8",
+    "pinyin": "jiū",
+    "radicals": "纟"
+  },
+  {
+    "word": "绢",
+    "oldword": "絹",
+    "strokes": "13",
+    "pinyin": "juàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "绝",
+    "oldword": "絶",
+    "strokes": "12",
+    "pinyin": "jué",
+    "radicals": "纟"
+  },
+  {
+    "word": "缂",
+    "oldword": "緙",
+    "strokes": "15",
+    "pinyin": "kè",
+    "radicals": "纟"
+  },
+  {
+    "word": "绔",
+    "oldword": "絝",
+    "strokes": "12",
+    "pinyin": "kù",
+    "radicals": "纟"
+  },
+  {
+    "word": "纩",
+    "oldword": "纊",
+    "strokes": "9",
+    "pinyin": "kuànɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缆",
+    "oldword": "纜",
+    "strokes": "15",
+    "pinyin": "lǎn",
+    "radicals": "纟"
+  },
+  {
+    "word": "缧",
+    "oldword": "縲",
+    "strokes": "17",
+    "pinyin": "léi",
+    "radicals": "纟"
+  },
+  {
+    "word": "缡",
+    "oldword": "縭",
+    "strokes": "16",
+    "pinyin": "lí",
+    "radicals": "纟"
+  },
+  {
+    "word": "练",
+    "oldword": "練",
+    "strokes": "11",
+    "pinyin": "liàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "缭",
+    "oldword": "繚",
+    "strokes": "18",
+    "pinyin": "liáo",
+    "radicals": "纟"
+  },
+  {
+    "word": "绫",
+    "oldword": "綾",
+    "strokes": "14",
+    "pinyin": "línɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "绺",
+    "oldword": "綹",
+    "strokes": "14",
+    "pinyin": "liǔ",
+    "radicals": "纟"
+  },
+  {
+    "word": "绿",
+    "oldword": "緑",
+    "strokes": "14",
+    "pinyin": "lǜ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缕",
+    "oldword": "縷",
+    "strokes": "15",
+    "pinyin": "lǚ",
+    "radicals": "纟"
+  },
+  {
+    "word": "纶",
+    "oldword": "綸",
+    "strokes": "9",
+    "pinyin": "lún",
+    "radicals": "纟"
+  },
+  {
+    "word": "络",
+    "oldword": "络",
+    "strokes": "12",
+    "pinyin": "luò",
+    "radicals": "纟"
+  },
+  {
+    "word": "缦",
+    "oldword": "縵",
+    "strokes": "17",
+    "pinyin": "màn",
+    "radicals": "纟"
+  },
+  {
+    "word": "绵",
+    "oldword": "綿",
+    "strokes": "14",
+    "pinyin": "mián",
+    "radicals": "纟"
+  },
+  {
+    "word": "缅",
+    "oldword": "緬",
+    "strokes": "15",
+    "pinyin": "miǎn",
+    "radicals": "纟"
+  },
+  {
+    "word": "缈",
+    "oldword": "緲",
+    "strokes": "15",
+    "pinyin": "miǎo",
+    "radicals": "纟"
+  },
+  {
+    "word": "缗",
+    "oldword": "緡",
+    "strokes": "15",
+    "pinyin": "mín",
+    "radicals": "纟"
+  },
+  {
+    "word": "缪",
+    "oldword": "繆",
+    "strokes": "17",
+    "pinyin": "miù",
+    "radicals": "纟"
+  },
+  {
+    "word": "纳",
+    "oldword": "納",
+    "strokes": "10",
+    "pinyin": "nà",
+    "radicals": "纟"
+  },
+  {
+    "word": "纽",
+    "oldword": "紐",
+    "strokes": "10",
+    "pinyin": "niǔ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缥",
+    "oldword": "縹",
+    "strokes": "17",
+    "pinyin": "piāo",
+    "radicals": "纟"
+  },
+  {
+    "word": "绮",
+    "oldword": "綺",
+    "strokes": "14",
+    "pinyin": "qǐ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缱",
+    "oldword": "繾",
+    "strokes": "19",
+    "pinyin": "qiǎn",
+    "radicals": "纟"
+  },
+  {
+    "word": "缲",
+    "oldword": "纑",
+    "strokes": "19",
+    "pinyin": "qiāo",
+    "radicals": "纟"
+  },
+  {
+    "word": "绻",
+    "oldword": "緅",
+    "strokes": "14",
+    "pinyin": "quǎn",
+    "radicals": "纟"
+  },
+  {
+    "word": "绕",
+    "oldword": "繞",
+    "strokes": "12",
+    "pinyin": "rào",
+    "radicals": "纟"
+  },
+  {
+    "word": "纫",
+    "oldword": "紉",
+    "strokes": "9",
+    "pinyin": "rèn",
+    "radicals": "纟"
+  },
+  {
+    "word": "绒",
+    "oldword": "絨",
+    "strokes": "12",
+    "pinyin": "rónɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缛",
+    "oldword": "縟",
+    "strokes": "16",
+    "pinyin": "rù",
+    "radicals": "纟"
+  },
+  {
+    "word": "缫",
+    "oldword": "繅",
+    "strokes": "17",
+    "pinyin": "sāo",
+    "radicals": "纟"
+  },
+  {
+    "word": "纱",
+    "oldword": "紗",
+    "strokes": "10",
+    "pinyin": "shā",
+    "radicals": "纟"
+  },
+  {
+    "word": "缮",
+    "oldword": "繕",
+    "strokes": "18",
+    "pinyin": "shàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "绱",
+    "oldword": "緔",
+    "strokes": "14",
+    "pinyin": "shànɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "绍",
+    "oldword": "絙",
+    "strokes": "11",
+    "pinyin": "shào",
+    "radicals": "纟"
+  },
+  {
+    "word": "绅",
+    "oldword": "紳",
+    "strokes": "11",
+    "pinyin": "shēn",
+    "radicals": "纟"
+  },
+  {
+    "word": "绳",
+    "oldword": "纊",
+    "strokes": "14",
+    "pinyin": "shénɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "绶",
+    "oldword": "緍",
+    "strokes": "14",
+    "pinyin": "shòu",
+    "radicals": "纟"
+  },
+  {
+    "word": "纾",
+    "oldword": "紓",
+    "strokes": "10",
+    "pinyin": "shū",
+    "radicals": "纟"
+  },
+  {
+    "word": "缌",
+    "oldword": "緦",
+    "strokes": "15",
+    "pinyin": "sī",
+    "radicals": "纟"
+  },
+  {
+    "word": "绥",
+    "oldword": "綏",
+    "strokes": "13",
+    "pinyin": "suí",
+    "radicals": "纟"
+  },
+  {
+    "word": "缩",
+    "oldword": "縮",
+    "strokes": "17",
+    "pinyin": "suō",
+    "radicals": "纟"
+  },
+  {
+    "word": "绦",
+    "oldword": "縧",
+    "strokes": "13",
+    "pinyin": "tāo",
+    "radicals": "纟"
+  },
+  {
+    "word": "绨",
+    "oldword": "綈",
+    "strokes": "13",
+    "pinyin": "tí",
+    "radicals": "纟"
+  },
+  {
+    "word": "缇",
+    "oldword": "緹",
+    "strokes": "15",
+    "pinyin": "tí",
+    "radicals": "纟"
+  },
+  {
+    "word": "统",
+    "oldword": "統",
+    "strokes": "12",
+    "pinyin": "tǒnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "纨",
+    "oldword": "紈",
+    "strokes": "9",
+    "pinyin": "wán",
+    "radicals": "纟"
+  },
+  {
+    "word": "绾",
+    "oldword": "緐",
+    "strokes": "14",
+    "pinyin": "wǎn",
+    "radicals": "纟"
+  },
+  {
+    "word": "维",
+    "oldword": "緎",
+    "strokes": "14",
+    "pinyin": "wéi",
+    "radicals": "纟"
+  },
+  {
+    "word": "纬",
+    "oldword": "緯",
+    "strokes": "10",
+    "pinyin": "wěi",
+    "radicals": "纟"
+  },
+  {
+    "word": "纹",
+    "oldword": "紋",
+    "strokes": "10",
+    "pinyin": "wén",
+    "radicals": "纟"
+  },
+  {
+    "word": "缊",
+    "oldword": "縜",
+    "strokes": "15",
+    "pinyin": "wēn",
+    "radicals": "纟"
+  },
+  {
+    "word": "细",
+    "oldword": "細",
+    "strokes": "11",
+    "pinyin": "xì",
+    "radicals": "纟"
+  },
+  {
+    "word": "缐",
+    "oldword": "線",
+    "strokes": "15",
+    "pinyin": "xiàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "线",
+    "oldword": "緌",
+    "strokes": "11",
+    "pinyin": "xiàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "纤",
+    "oldword": "縴",
+    "strokes": "9",
+    "pinyin": "xiān",
+    "radicals": "纟"
+  },
+  {
+    "word": "缃",
+    "oldword": "緗",
+    "strokes": "15",
+    "pinyin": "xiānɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "绡",
+    "oldword": "綃",
+    "strokes": "13",
+    "pinyin": "xiāo",
+    "radicals": "纟"
+  },
+  {
+    "word": "缬",
+    "oldword": "纈",
+    "strokes": "18",
+    "pinyin": "xié",
+    "radicals": "纟"
+  },
+  {
+    "word": "绁",
+    "oldword": "紲",
+    "strokes": "11",
+    "pinyin": "xiè",
+    "radicals": "纟"
+  },
+  {
+    "word": "绣",
+    "oldword": "綉",
+    "strokes": "13",
+    "pinyin": "xiù",
+    "radicals": "纟"
+  },
+  {
+    "word": "绪",
+    "oldword": "緒",
+    "strokes": "14",
+    "pinyin": "xù",
+    "radicals": "纟"
+  },
+  {
+    "word": "续",
+    "oldword": "續",
+    "strokes": "14",
+    "pinyin": "xù",
+    "radicals": "纟"
+  },
+  {
+    "word": "绚",
+    "oldword": "絢",
+    "strokes": "12",
+    "pinyin": "xuàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "绎",
+    "oldword": "繹",
+    "strokes": "11",
+    "pinyin": "yì",
+    "radicals": "纟"
+  },
+  {
+    "word": "缢",
+    "oldword": "縪",
+    "strokes": "16",
+    "pinyin": "yì",
+    "radicals": "纟"
+  },
+  {
+    "word": "缨",
+    "oldword": "纓",
+    "strokes": "17",
+    "pinyin": "yīnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "纡",
+    "oldword": "紆",
+    "strokes": "9",
+    "pinyin": "yū",
+    "radicals": "纟"
+  },
+  {
+    "word": "缘",
+    "oldword": "緣",
+    "strokes": "15",
+    "pinyin": "yuán",
+    "radicals": "纟"
+  },
+  {
+    "word": "约",
+    "oldword": "約",
+    "strokes": "9",
+    "pinyin": "yuē",
+    "radicals": "纟"
+  },
+  {
+    "word": "纭",
+    "oldword": "紜",
+    "strokes": "10",
+    "pinyin": "yún",
+    "radicals": "纟"
+  },
+  {
+    "word": "缯",
+    "oldword": "繒",
+    "strokes": "18",
+    "pinyin": "zēnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "绽",
+    "oldword": "綻",
+    "strokes": "14",
+    "pinyin": "zhàn",
+    "radicals": "纟"
+  },
+  {
+    "word": "缜",
+    "oldword": "縝",
+    "strokes": "16",
+    "pinyin": "zhěn",
+    "radicals": "纟"
+  },
+  {
+    "word": "纸",
+    "oldword": "紙",
+    "strokes": "10",
+    "pinyin": "zhǐ",
+    "radicals": "纟"
+  },
+  {
+    "word": "织",
+    "oldword": "織",
+    "strokes": "11",
+    "pinyin": "zhī",
+    "radicals": "纟"
+  },
+  {
+    "word": "终",
+    "oldword": "絢",
+    "strokes": "11",
+    "pinyin": "zhōnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "纣",
+    "oldword": "紂",
+    "strokes": "9",
+    "pinyin": "zhòu",
+    "radicals": "纟"
+  },
+  {
+    "word": "绉",
+    "oldword": "縰",
+    "strokes": "11",
+    "pinyin": "zhòu",
+    "radicals": "纟"
+  },
+  {
+    "word": "缀",
+    "oldword": "緔",
+    "strokes": "14",
+    "pinyin": "zhuì",
+    "radicals": "纟"
+  },
+  {
+    "word": "缒",
+    "oldword": "縫",
+    "strokes": "15",
+    "pinyin": "zhuì",
+    "radicals": "纟"
+  },
+  {
+    "word": "缁",
+    "oldword": "緇",
+    "strokes": "14",
+    "pinyin": "zī",
+    "radicals": "纟"
+  },
+  {
+    "word": "纵",
+    "oldword": "縱",
+    "strokes": "10",
+    "pinyin": "zònɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "综",
+    "oldword": "綾",
+    "strokes": "14",
+    "pinyin": "zōnɡ",
+    "radicals": "纟"
+  },
+  {
+    "word": "组",
+    "oldword": "絤",
+    "strokes": "11",
+    "pinyin": "zǔ",
+    "radicals": "纟"
+  },
+  {
+    "word": "缵",
+    "oldword": "纘",
+    "strokes": "22",
+    "pinyin": "zuǎn",
+    "radicals": "纟"
+  }
+]
