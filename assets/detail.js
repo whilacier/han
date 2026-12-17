@@ -155,8 +155,8 @@ function inlineImgs(s) {
 var APP = "detail.html";
 var Q = new URLSearchParams(location.search);
 var ARG = (Q.get("char") || Q.get("c") || Q.get("q") || "").trim();
-var PANES = [["基本解释","basic",0],["详细解释","detail",0],["國語辭典","dict",0],
-  ["康熙字典","kangxi",0],["说文解字","shuowen",0],
+var PANES = [["基本解释","basic",0],["详细解释","detail",0],["笔划五行","parts",0],
+  ["國語辭典","dict",0],["康熙字典","kangxi",0],["说文解字","shuowen",0],
   ["字源字形","glyph",0],["组词","words",1],["成语","idioms",1]];
 var LABELS = /^(书证|例如|常用词组|同本义|本义|又如|另见|方言读音|音系简文|音标 & 周边语言|字源演变|字形对比|各书体字形实例|异体字|说文解字注|▼.*)$/;
 var app = document.getElementById("app");
@@ -404,6 +404,161 @@ function initHeadStroke(cp, word, count) {
   if (can) hwSetIcon("play", false);
 }
 
+/* ===== 部件拆分：结构 / 一级部件 / 基础部件 / 拆解层级 / 全部拆法 =====
+   拆解数据由使用方自行放入站点 data/ 目录，页面只按需读取、不改动这些文件：
+     data/meta.js        -> window.__HZM__ = {abbr:{}, cm:{}, ps:{}}
+     data/wuxing.js      -> window.__HZW__ = {木:…, 火:…, 土:…, 金:…, 水:…, 待定:…}
+     data/<码点前两位>.js -> window.__HZD__[前两位] = { "码点": {s,p,b,t,a}, … }
+   只在点开「部件拆分」栏时才请求，没点开的字不消耗这部分流量。 */
+var PT_SCRIPTS = {};
+function ptScript(src) {
+  if (PT_SCRIPTS[src]) return PT_SCRIPTS[src];
+  PT_SCRIPTS[src] = new Promise(function (res) {
+    var s = document.createElement("script");
+    s.src = src;
+    s.onload = function () { res(true); };
+    s.onerror = function () { res(false); };
+    document.head.appendChild(s);
+  });
+  return PT_SCRIPTS[src];
+}
+var PT_WX = {}, PT_WX_ORDER = ["木", "火", "土", "金", "水", "待定"];
+var PT_WX_COLOR = {"木": "#417a5a", "火": "#b4432e", "土": "#a97e22",
+  "金": "#0000FF", "水": "#2f5d8a", "待定": "#9a9184"};
+function ptEsc(s) {
+  return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+function ptBuildWx(groups) {
+  PT_WX = {};
+  PT_WX_ORDER.forEach(function (g) {
+    var cs = Array.from(((groups && groups[g]) || ""));
+    for (var i = 0; i < cs.length; i++) { if (!(cs[i] in PT_WX)) PT_WX[cs[i]] = g; }
+  });
+}
+function ptWxOf(ch) { return (PT_WX[ch] || "") || "待定"; }
+function ptWxColor(ch) { return PT_WX_COLOR[ptWxOf(ch)] || PT_WX_COLOR["待定"]; }
+function ptPartBox(name, cls, cnt) {
+  return '<span class="' + cls + '" style="--pt-wxc:' + ptWxColor(name) + '">'
+    + '<span class="pt-g">' + ptEsc(name) + '</span>'
+    + '<span class="pt-w">' + ptEsc(ptWxOf(name)) + '</span>'
+    + (cnt == null ? "" : '<i class="pt-cnt">' + ptEsc(cnt) + '</i>')
+    + '</span>';
+}
+function ptSec(title, note) {
+  return '<div class="pt-sec"><i></i><span>' + ptEsc(title) + '</span><b></b>'
+    + (note ? '<span class="pt-n">' + ptEsc(note) + '</span>' : "") + '</div>';
+}
+function ptDepth(node) {
+  if (typeof node === "string") return 0;
+  var kids = (node && node[1]) || [];
+  if (!kids.length) return 1;
+  return 1 + Math.max.apply(null, kids.map(ptDepth));
+}
+function ptIsOne(name) { return Array.from(String(name == null ? "" : name)).length === 1; }
+function ptWxAttr(name) { return ptIsOne(name) ? ' style="--pt-wxc:' + ptWxColor(name) + '"' : ''; }
+function ptWxSpan(name) { return ptIsOne(name) ? '<span class="pt-w">' + ptEsc(ptWxOf(name)) + '</span>' : ''; }
+function ptTree(node, isRoot) {
+  if (typeof node === "string") {
+    return '<div class="pt-node"><span class="pt-chip pt-leaf"' + ptWxAttr(node) + '>'
+      + '<span class="pt-g">' + ptEsc(node) + '</span>' + ptWxSpan(node) + '</span></div>';
+  }
+  var raw = node[0], kids = (node && node[1]) || [];
+  var chip = '<span class="pt-chip' + (isRoot ? ' pt-root' : '') + '"'
+    + (isRoot ? '' : ptWxAttr(raw)) + '>'
+    + '<span class="pt-g">' + ptEsc(raw) + '</span>'
+    + (isRoot ? '' : ptWxSpan(raw))
+    + '</span>';
+  var box = kids.length
+    ? '<div class="pt-kids">' + kids.map(function (k) { return ptTree(k, false); }).join("") + '</div>'
+    : '';
+  return '<div class="pt-node">' + chip + box + '</div>';
+}
+function ptUniq(arr) {
+  var m = new Map();
+  (arr || []).forEach(function (x) { m.set(x, (m.get(x) || 0) + 1); });
+  return Array.from(m.entries());
+}
+function ptStruct(meta, s) {
+  if (!s || s === "null") return "未知结构";
+  return ((meta && meta.cm) || {})[s] || s;
+}
+function ptRender(pane, meta, rec, cp, ch) {
+  var p = rec.p || [], b = rec.b || [], a = rec.a || null, t = rec.t || null;
+  var uq = ptUniq(b), h = "";
+  h += '<div class="pt-top"><span class="pt-tag">' + ptEsc(ptStruct(meta, rec.s))
+    + '</span><span class="pt-code">U+' + ptEsc(cp) + '</span></div>';
+  h += '<div class="pt-box">' + ptSec("一级部件", p.length ? p.length + " 个" : "");
+  h += p.length
+    ? '<div class="pt-parts">' + p.map(function (x) { return ptPartBox(x, "pt-part", null); }).join("") + '</div>'
+    : '<p class="pt-hint">未给出可拆部件，通常为独体字或笔画字，本身即最小单元。</p>';
+  h += '</div>';
+  h += '<div class="pt-box">' + ptSec("基础部件（去重）",
+    b.length ? "共 " + b.length + " 个，去重后 " + uq.length + " 种" : "");
+  h += uq.length
+    ? '<div class="pt-parts">' + uq.map(function (x) {
+        return ptPartBox(x[0], "pt-part pt-base pt-sm", x[1] > 1 ? "×" + x[1] : null);
+      }).join("") + '</div>'
+    : '<p class="pt-hint">未记录基础部件。</p>';
+  h += '</div>';
+  h += '<div class="pt-box">' + ptSec("拆解层级", t ? "最深 " + (ptDepth(t) || 1) + " 层" : "");
+  h += t ? '<div class="pt-tree">' + ptTree(t, true) + '</div>'
+    : '<p class="pt-hint">未记录递归树，可用上方一级部件查看。</p>';
+  h += '</div>';
+  var same = a && a.length === 1 && a[0].length === p.length
+    && a[0].every(function (x, i) { return x === p[i]; });
+  if (a && a.length && !same) {
+    h += '<div class="pt-box">' + ptSec("字库中的全部拆法", a.length + " 种");
+    a.forEach(function (one) {
+      h += '<div class="pt-parts">'
+        + one.map(function (x) { return ptPartBox(x, "pt-part pt-sm", null); }).join("")
+        + '</div>';
+    });
+    h += '</div>';
+  }
+  pane.innerHTML = h;
+}
+function ptMissing(pane, title, hintHtml) {
+  pane.innerHTML = '<div class="pt-msg"><div class="pt-t">' + ptEsc(title) + '</div>'
+    + '<p class="pt-hint">' + hintHtml + '</p></div>';
+}
+function ptInit(pane, cp, ch) {
+  if (pane.getAttribute("data-pt-ready")) return;
+  pane.setAttribute("data-pt-ready", "1");
+  cp = String(cp || "").toUpperCase();
+  if (!cp) { ptMissing(pane, "暂无部件数据", "本字没有可用的码点，无法定位拆解数据。"); return; }
+  var pre = cp.slice(0, 2);
+  pane.innerHTML = '<p class="empty">正在加载「' + ptEsc(ch) + '」的拆解数据…</p>';
+  Promise.all([
+    window.__HZM__ ? Promise.resolve(true) : ptScript("data/meta.js"),
+    window.__HZW__ ? Promise.resolve(true) : ptScript("data/wuxing.js"),
+    (window.__HZD__ && window.__HZD__[pre]) ? Promise.resolve(true) : ptScript("data/" + pre + ".js"),
+  ]).then(function (loaded) {
+    ptBuildWx(window.__HZW__);
+    var meta = window.__HZM__ || {abbr: {}, cm: {}, ps: {}};
+    var shard = (window.__HZD__ && window.__HZD__[pre]) || null;
+    var rec = shard ? shard[cp] : null;
+    if (rec) {
+      try { ptRender(pane, meta, rec, cp, ch); }
+      catch (e) {
+        ptMissing(pane, "拆解数据格式不符合预期",
+          "已读到 <code>data/" + ptEsc(pre) + ".js</code> 中 <code>U+" + ptEsc(cp)
+          + "</code> 的记录，但字段结构无法渲染，请核对部件、层级字段是否为数组。");
+      }
+      return;
+    }
+    if (!loaded[2]) {
+      ptMissing(pane, "没有读到部件拆解数据",
+        '请在站点 <code>data/</code> 目录下放入拆解数据：<code>data/meta.js</code>、'
+        + '<code>data/wuxing.js</code>，以及本字所在分片 <code>data/' + ptEsc(pre) + '.js</code>。');
+    } else {
+      ptMissing(pane, "该字在拆解数据中未收录",
+        '分片 <code>data/' + ptEsc(pre) + '.js</code> 里没有 <code>U+' + ptEsc(cp)
+        + '</code>（' + ptEsc(ch) + '）的记录。');
+    }
+  });
+}
+
 /* ---- 渲染单字 ---- */
 function renderChar(d, cp) {
   SHEET_MAX_W = d.sheetMaxW || 0;
@@ -443,11 +598,14 @@ function renderChar(d, cp) {
       var pane = document.getElementById("pane-" + p[1]);
       pane.classList.add("on");
       loadPaneImages(pane);
+      if (p[1] === "parts") ptInit(pane, cp, d.word);
     };
     tabs.appendChild(b);
     var div = document.createElement("div");
     div.className = "pane" + (i === 0 ? " on" : ""); div.id = "pane-" + p[1];
-    div.innerHTML = (((p[1]==="basic"||p[1]==="detail"||p[1]==="dict")&&isDictText(S[p[1]])) ? renderDictText(S[p[1]], p[1]) : toHtml(S[p[1]], p[2]));
+    div.innerHTML = (p[1] === "parts")
+      ? '<p class="empty">点开本栏后，按需加载这个字的部件拆解数据。</p>'
+      : (((p[1]==="basic"||p[1]==="detail"||p[1]==="dict")&&isDictText(S[p[1]])) ? renderDictText(S[p[1]], p[1]) : toHtml(S[p[1]], p[2]));
     paneWrap.appendChild(div);
   });
   loadPaneImages(document.querySelector("#paneWrap .pane.on"));
