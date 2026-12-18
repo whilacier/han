@@ -425,6 +425,8 @@ function ptScript(src) {
 var PT_WX = {}, PT_WX_ORDER = ["木", "火", "土", "金", "水", "待定"];
 var PT_WX_COLOR = {"木": "#417a5a", "火": "#b4432e", "土": "#a97e22",
   "金": "#0000FF", "水": "#2f5d8a", "待定": "#9a9184"};
+/* 整字的五行取 JSON 的 wuxing 字段，颜色沿用部件五行的同一套配色 */
+function wxColor(w) { return PT_WX_COLOR[w] || PT_WX_COLOR["待定"]; }
 function ptEsc(s) {
   return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
     .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -483,11 +485,14 @@ function ptStruct(meta, s) {
   if (!s || s === "null") return "未知结构";
   return ((meta && meta.cm) || {})[s] || s;
 }
-function ptRender(pane, meta, rec, cp, ch) {
+function ptRender(pane, meta, rec, cp, ch, wx) {
   var p = rec.p || [], b = rec.b || [], a = rec.a || null, t = rec.t || null;
   var uq = ptUniq(b), h = "";
   h += '<div class="pt-top"><span class="pt-tag">' + ptEsc(ptStruct(meta, rec.s))
-    + '</span><span class="pt-code">U+' + ptEsc(cp) + '</span></div>';
+    + '</span><span class="pt-code">U+' + ptEsc(cp) + '</span>'
+    + (wx ? '<span class="pt-rootwx" style="color:' + wxColor(wx) + '">整字五行 <b>'
+        + ptEsc(wx) + '</b></span>' : '')
+    + '</div>';
   h += '<div class="pt-box">' + ptSec("一级部件", p.length ? p.length + " 个" : "");
   h += p.length
     ? '<div class="pt-parts">' + p.map(function (x) { return ptPartBox(x, "pt-part", null); }).join("") + '</div>'
@@ -518,15 +523,17 @@ function ptRender(pane, meta, rec, cp, ch) {
   }
   pane.innerHTML = h;
 }
-function ptMissing(pane, title, hintHtml) {
-  pane.innerHTML = '<div class="pt-msg"><div class="pt-t">' + ptEsc(title) + '</div>'
+function ptMissing(pane, title, hintHtml, wx) {
+  pane.innerHTML = (wx ? '<div class="pt-top"><span class="pt-rootwx" style="color:'
+      + wxColor(wx) + '">整字五行 <b>' + ptEsc(wx) + '</b></span></div>' : '')
+    + '<div class="pt-msg"><div class="pt-t">' + ptEsc(title) + '</div>'
     + '<p class="pt-hint">' + hintHtml + '</p></div>';
 }
-function ptInit(pane, cp, ch) {
+function ptInit(pane, cp, ch, wx) {
   if (pane.getAttribute("data-pt-ready")) return;
   pane.setAttribute("data-pt-ready", "1");
   cp = String(cp || "").toUpperCase();
-  if (!cp) { ptMissing(pane, "暂无部件数据", "本字没有可用的码点，无法定位拆解数据。"); return; }
+  if (!cp) { ptMissing(pane, "暂无部件数据", "本字没有可用的码点，无法定位拆解数据。", wx); return; }
   var pre = cp.slice(0, 2);
   pane.innerHTML = '<p class="empty">正在加载「' + ptEsc(ch) + '」的拆解数据…</p>';
   Promise.all([
@@ -539,22 +546,22 @@ function ptInit(pane, cp, ch) {
     var shard = (window.__HZD__ && window.__HZD__[pre]) || null;
     var rec = shard ? shard[cp] : null;
     if (rec) {
-      try { ptRender(pane, meta, rec, cp, ch); }
+      try { ptRender(pane, meta, rec, cp, ch, wx); }
       catch (e) {
         ptMissing(pane, "拆解数据格式不符合预期",
           "已读到 <code>data/" + ptEsc(pre) + ".js</code> 中 <code>U+" + ptEsc(cp)
-          + "</code> 的记录，但字段结构无法渲染，请核对部件、层级字段是否为数组。");
+          + "</code> 的记录，但字段结构无法渲染，请核对部件、层级字段是否为数组。", wx);
       }
       return;
     }
     if (!loaded[2]) {
       ptMissing(pane, "没有读到部件拆解数据",
         '请在站点 <code>data/</code> 目录下放入拆解数据：<code>data/meta.js</code>、'
-        + '<code>data/wuxing.js</code>，以及本字所在分片 <code>data/' + ptEsc(pre) + '.js</code>。');
+        + '<code>data/wuxing.js</code>，以及本字所在分片 <code>data/' + ptEsc(pre) + '.js</code>。', wx);
     } else {
       ptMissing(pane, "该字在拆解数据中未收录",
         '分片 <code>data/' + ptEsc(pre) + '.js</code> 里没有 <code>U+' + ptEsc(cp)
-        + '</code>（' + ptEsc(ch) + '）的记录。');
+        + '</code>（' + ptEsc(ch) + '）的记录。', wx);
     }
   });
 }
@@ -577,6 +584,7 @@ function renderChar(d, cp) {
     + '<span class="chip">拼音 <b>' + esc(d.pinyin || "—") + '</b></span>'
     + '<span class="chip">部首 <b>' + esc(d.radicals || "—") + '</b></span>'
     + '<span class="chip">笔画 <b>' + esc(d.strokes || "—") + '</b></span>'
+    + '<span class="chip">五行 <b style="color:' + wxColor(d.wuxing) + '">' + esc(d.wuxing || "—") + '</b></span>'
     + '<span class="chip">统一码 <b>' + esc(d.code || "—") + '</b></span>'
     + '</div>'
     + '<div class="kv"><div class="k">字头</div><div class="v">' + esc(d.word) + '</div></div>'
@@ -598,7 +606,7 @@ function renderChar(d, cp) {
       var pane = document.getElementById("pane-" + p[1]);
       pane.classList.add("on");
       loadPaneImages(pane);
-      if (p[1] === "parts") ptInit(pane, cp, d.word);
+      if (p[1] === "parts") ptInit(pane, cp, d.word, d.wuxing);
     };
     tabs.appendChild(b);
     var div = document.createElement("div");
