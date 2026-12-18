@@ -1,0 +1,172 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""用 hanzipy（CHISE IDS 数据）重做汉字拆解，输出与展示页兼容的数据。
+
+拆解口径：
+  - 部首选自 hanzipy 部首表（390 条），一律作为基础部件不再下拆
+  - 独体字（structure_map 中结构为 D0）作为基础部件
+  - 数字引用（如 37508）展开为其组成部件
+  - 重复类（r3tr/r4a 等）按次数展开（森=木木木、灬=丶丶丶丶）
+输出：
+  hanzi_hanzipy_result.json   完整可读版
+  hanzi_hanzipy_min.json      单字母缩写版（供展示页切片）
+"""
+import json, time
+from hanzipy.decomposer import HanziDecomposer
+
+hd = HanziDecomposer()
+C = hd.characters
+R = hd.radicals
+SM = json.load(open('rawdata/structure_map.json', encoding='utf-8'))
+OLD = json.load(open('hanzi_recursive_result_min.json', encoding='utf-8'))
+
+# 结构代码对照表沿用旧数据
+CM = OLD['_cm']
+
+def rep_exp(t, comps):
+    if t and t[0] == 'r' and len(t) > 1 and t[1] in '34567' and len(comps) == 1:
+        return [comps[0]] * int(t[1])
+    return None
+
+def direct(tok):
+    """tok 的直接子部件（数字未解析）；None 表示叶子（笔画/无定义）"""
+    info = C.get(tok)
+    if not info:
+        return None
+    t = info['decomposition_type']; comps = info['components']
+    if t == 'c':
+        return None
+    r = rep_exp(t, comps)
+    if r is not None:
+        return r
+    return comps
+
+def is_stop(tok):
+    if tok.isdigit():
+        return False
+    if tok in R:
+        return True
+    if SM.get(tok) == 'D0':
+        return True
+    return False
+
+def one_level(tok, _seen=None):
+    """一级部件：数字引用展开、重复类展开，但不递归非数字部件"""
+    if _seen is None:
+        _seen = set()
+    if tok in _seen:
+        return [tok]
+    d = direct(tok)
+    if d is None:
+        return []
+    out = []
+    for c in d:
+        if c.isdigit():
+            out.extend(one_level(c, _seen | {tok}))
+        else:
+            out.append(c)
+    return out
+
+def decomp(tok, seen=None):
+    """递归到基础部件（含重复，按顺序）"""
+    if seen is None:
+        seen = set()
+    if tok in seen:
+        return [tok]
+    d = direct(tok)
+    if d is None:
+        return [tok]
+    if is_stop(tok):
+        return [tok]
+    out = []
+    for c in d:
+        out.extend(decomp(c, seen | {tok}))
+    return out
+
+def _kids_of(tok, seen):
+    """返回 tok 的子节点（已消解数字、透明折叠）。
+    数字ID（CHISE 无Unicode码位的内部部件）不显示标签，
+    其真实子部件直接上提；单孩子数字则折叠成该孩子本身。"""
+    d = direct(tok)
+    if d is None:
+        return None
+    out = []
+    for c in d:
+        if c.isdigit():
+            sub = _kids_of(c, seen | {tok} | {c})
+            if sub is None:
+                # 数字取不到定义：尽量用官方递归彻底展开；仍无果则跳过（不显示数字）
+                continue
+            out.extend(sub)
+        else:
+            node = tree(c, seen | {tok})
+            out.append(node)
+    return out
+
+
+def tree(tok, seen=None):
+    """递归树：叶子为字符串，节点为 [部件, [子节点…]]；数字部件透明。"""
+    if seen is None:
+        seen = set()
+    if tok in seen:
+        return tok
+    if tok.isdigit():
+        # 入口即数字：直接透明成其展开
+        sub = _kids_of(tok, seen)
+        if not sub:
+            return tok
+        return sub[0] if len(sub) == 1 else ['　', sub]
+    d = direct(tok)
+    if d is None or is_stop(tok):
+        return tok
+    kids = _kids_of(tok, seen)
+    if not kids:
+        return tok
+    return [tok, kids]
+
+def main():
+    chars = []
+    with open('17251605221197117335/17975073532297fqAzG.txt', encoding='utf-8') as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                chars.append(line.split('.')[0])
+
+    full = {}
+    mini = {}
+    parts_all = {}
+    t0 = time.time()
+    for code in chars:
+        ch = chr(int(code, 16))
+        p = one_level(ch)
+        b = decomp(ch)
+        t = tree(ch)
+        s = SM.get(ch)
+        rec = {'汉字': ch, '结构代码': s, '部件': p, '基础部件': b, '递归树': t}
+        full[code] = rec
+        m = {}
+        if s:
+            m['s'] = s
+        m['p'] = p
+        m['b'] = b
+        m['t'] = t
+        mini[code] = m
+        for x in set(b):
+            parts_all[x] = parts_all.get(x, 0) + 1
+
+    mini['_abbr'] = OLD['_abbr']
+    mini['_cm'] = CM
+    mini['_ps'] = OLD.get('_ps', {})
+
+    with open('hanzi_hanzipy_result.json', 'w', encoding='utf-8') as f:
+        json.dump(full, f, ensure_ascii=False, indent=2)
+    with open('hanzi_hanzipy_min.json', 'w', encoding='utf-8') as f:
+        json.dump(mini, f, ensure_ascii=False, separators=(',', ':'))
+
+    print('字数:', len(chars))
+    print('耗时: %.1fs' % (time.time() - t0))
+    print('基础部件种类:', len(parts_all))
+    print('最高频部件:', sorted(parts_all.items(), key=lambda x: -x[1])[:12])
+
+if __name__ == '__main__':
+    main()

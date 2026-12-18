@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>汉字拆解 · 部件图谱</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --paper:#f4efe5;
+  --card:#fffdf9;
+  --ink:#211e19;
+  --ink2:#6c6457;
+  --ink3:#9a9184;
+  --line:#e5ddce;
+  --line2:#d6cbb6;
+  --seal:#ad3a2d;
+  --seal-soft:rgba(173,58,45,.08);
+  --jade:#3b6a57;
+  --jade-soft:#f3faf6;
+  --shadow:0 18px 40px -26px rgba(72,60,36,.5);
+  --wx-mu:#417a5a;      /* 木 · 青 */
+  --wx-huo:#b4432e;     /* 火 · 赤 */
+  --wx-tu:#a97e22;      /* 土 · 黄 */
+  --wx-jin:#8d7a46;     /* 金 · 白（宣纸底改用暖金灰） */
+  --wx-shui:#2f5d8a;    /* 水 · 玄 */
+  --wx-none:#9a9184;    /* 未定 · 灰 */
+}
+html,body{margin:0}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(1100px 520px at 8% -12%, #fffdf7 0%, rgba(255,253,247,0) 60%),
+    radial-gradient(900px 460px at 102% 2%, #efe6d5 0%, rgba(239,230,213,0) 55%),
+    var(--paper);
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+}
+.page{max-width:1060px;margin:0 auto;padding:32px 24px 54px}
+
+/* ---------- 顶栏 ---------- */
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.brand{display:flex;align-items:center;gap:14px}
+.seal{width:42px;height:42px;flex:none;border-radius:8px;background:var(--seal);color:#fff;display:grid;place-items:center;
+  font-family:"Songti SC","STSong",serif;font-size:13px;font-weight:700;letter-spacing:3px;writing-mode:vertical-rl;text-orientation:upright;box-shadow:0 10px 20px -14px rgba(173,58,45,.9)}
+.brand-txt .ver{display:inline-block;vertical-align:middle;margin-left:6px;padding:1px 7px;border:1px solid var(--line2);border-radius:20px;font-size:11px;font-weight:400;color:var(--ink3);letter-spacing:.5px;font-family:system-ui,sans-serif}
+.brand-txt h1{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;font-size:21px;margin:0 0 4px;letter-spacing:1px;font-weight:700}
+.brand-txt p{margin:0;font-size:12.5px;color:var(--ink3)}
+.brand-txt p code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:5px;padding:1px 5px;color:var(--ink2)}
+.search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line2);border-radius:999px;padding:5px 5px 5px 16px;box-shadow:0 8px 20px -16px rgba(72,60,36,.7)}
+.search input{border:0;outline:0;background:transparent;font-size:16px;width:132px;color:var(--ink);font-family:inherit}
+.search input::placeholder{color:var(--ink3);font-size:13px}
+.search button{border:0;cursor:pointer;background:var(--ink);color:#fff;font-size:13.5px;padding:8px 16px;border-radius:999px;font-family:inherit;letter-spacing:1px;transition:.18s}
+.search button:hover{background:var(--seal)}
+
+/* ---------- 主体 ---------- */
+.stage{display:grid;grid-template-columns:340px minmax(0,1fr);gap:22px;align-items:start}
+
+/* 左侧：字卡 */
+.glyph-card{position:relative;background:linear-gradient(180deg,#fffefa,#fdf9f0);border:1px solid var(--line);border-radius:20px;
+  padding:26px 20px 20px;text-align:center;box-shadow:var(--shadow);overflow:hidden}
+.glyph-card::after{content:"";position:absolute;inset:11px;border:1px solid rgba(190,176,148,.4);border-radius:13px;pointer-events:none}
+.tian{position:relative;width:216px;height:216px;margin:2px auto 0;display:grid;place-items:center;
+  border:1px dashed rgba(173,58,45,.3);border-radius:8px;background:radial-gradient(circle at 50% 46%, #fff 0%, rgba(255,255,255,0) 72%)}
+.tian::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;
+  background-image:repeating-linear-gradient(to bottom,rgba(173,58,45,.22) 0 5px,transparent 5px 11px)}
+.tian::after{content:"";position:absolute;top:50%;left:0;right:0;height:1px;
+  background-image:repeating-linear-gradient(to right,rgba(173,58,45,.22) 0 5px,transparent 5px 11px)}
+.glyph{position:relative;font-family:"Songti SC","STSong","Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;
+  font-weight:700;color:#1b1916;font-size:128px;line-height:1;letter-spacing:2px}
+.glyph-meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center}
+.tag{border:1px solid var(--seal);color:var(--seal);background:var(--seal-soft);border-radius:999px;padding:4px 13px;font-size:13px;letter-spacing:.5px}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.mini-row{margin-top:12px}
+.mini{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line2);background:#fff;color:var(--ink2);
+  border-radius:999px;padding:5px 13px;font-size:12.5px;cursor:pointer;font-family:inherit;transition:.18s}
+.mini:hover{border-color:var(--seal);color:var(--seal)}
+
+/* 右侧面板 */
+.panel{display:flex;flex-direction:column;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px 20px;box-shadow:0 14px 34px -30px rgba(72,60,36,.7)}
+.sec{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:13px;letter-spacing:2.5px;color:var(--ink2);font-weight:600}
+.sec i{width:7px;height:7px;background:var(--seal);transform:rotate(45deg);flex:none}
+.sec b.rule{flex:1;height:1px;background:var(--line);font-weight:400}
+.sec .n{letter-spacing:0;font-size:12px;color:var(--ink3);font-weight:400}
+.hint{margin:0;font-size:13px;color:var(--ink3);line-height:1.7}
+
+/* ---------- 五行：仅在部件方块 / 层级树上作小字与配色标记 ---------- */
+.parts{display:flex;flex-wrap:wrap;gap:10px}
+.part{width:68px;height:74px;background:#fff;border:1px solid var(--line2);border-radius:12px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;position:relative;
+  font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;color:var(--ink);
+  box-shadow:0 8px 18px -15px rgba(72,60,36,.9)}
+.part .g{font-size:29px;line-height:1}
+.part .w{font-size:11px;line-height:1;font-family:inherit;font-weight:600;letter-spacing:1px;color:var(--wxc,var(--wx-none))}
+.part::after{content:"";position:absolute;left:-1px;right:-1px;bottom:-1px;height:3px;background:var(--wxc,var(--wx-none));border-radius:0 0 12px 12px}
+.part.base{color:var(--jade);background:var(--jade-soft);border-color:#c9dbd1}
+.part.sm{width:56px;height:62px;border-radius:10px}
+.part.sm .g{font-size:23px}
+.part.sm .w{font-size:10px;letter-spacing:.5px}
+.part.sm::after{border-radius:0 0 10px 10px}
+.part .cnt{position:absolute;right:-7px;top:-7px;background:var(--seal);color:#fff;font-size:10px;font-style:normal;
+  font-family:inherit;border-radius:999px;padding:1px 6px;line-height:1.35}
+
+/* 拆解层级树 */
+.tree{display:flex;flex-direction:column;gap:0;font-size:15px}
+.node{position:relative}
+.node>.chip{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-width:44px;min-height:46px;padding:4px 13px 5px;border-radius:10px;
+  font-family:"Songti SC","STSong","Noto Serif CJK SC",serif;background:#fff;border:1px solid var(--line2);box-shadow:0 6px 14px -13px rgba(72,60,36,.9)}
+.node>.chip .g{font-size:21px;line-height:1.1}
+.node>.chip .w{font-size:10px;line-height:1;font-family:inherit;letter-spacing:1px;color:var(--wxc,var(--wx-none))}
+.chip.root{flex-direction:row;background:var(--ink);color:#fff;border-color:var(--ink);min-width:50px;min-height:0;height:50px;padding:0 13px;font-size:25px;font-weight:700;letter-spacing:1px}
+.chip.leaf{background:var(--jade-soft);color:var(--jade);border-color:#c9dbd1}
+.kids{margin:9px 0 3px 20px;padding-left:26px;border-left:1px dashed var(--line2);display:flex;flex-direction:column;gap:8px}
+.kids>.node::before{content:"";position:absolute;left:-26px;top:23px;width:20px;height:1px;background:var(--line2)}
+
+/* 空态 / 提示 */
+.hero{grid-column:1/-1;text-align:center;padding:34px 16px}
+.hero .big{font-family:"Songti SC","STSong",serif;font-size:30px;letter-spacing:2px;margin-bottom:12px}
+.hero .hint{font-size:13.5px}
+.hero .hint code{font-family:ui-monospace,Menlo,Consolas,monospace;background:#fff;border:1px solid var(--line);border-radius:5px;padding:1px 6px;color:var(--ink2)}
+.samples{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:24px}
+.sample{width:56px;height:56px;border-radius:12px;border:1px solid var(--line2);background:var(--card);
+  font-family:"Songti SC","STSong",serif;font-size:25px;color:var(--ink);cursor:pointer;transition:.18s;display:grid;place-items:center}
+.sample:hover{transform:translateY(-2px);border-color:var(--seal);color:var(--seal);box-shadow:0 12px 22px -16px rgba(173,58,45,.9)}
+.notice{grid-column:1/-1;text-align:center;padding:48px 16px;color:var(--ink2)}
+.notice .big{font-family:"Songti SC","STSong",serif;font-size:44px;color:var(--ink);margin-bottom:14px}
+.notice .hint{font-size:13.5px;max-width:520px;margin:0 auto}
+.loading{grid-column:1/-1;text-align:center;padding:70px 0;color:var(--ink3);font-size:14px;letter-spacing:3px}
+
+.foot{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3);text-align:center;line-height:1.8}
+
+@media (max-width:860px){
+  .stage{grid-template-columns:1fr}
+  .glyph-card{padding-top:22px}
+  .tian{width:190px;height:190px}
+  .glyph{font-size:112px}
+  .topbar{align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="topbar">
+    <div class="brand">
+      <div class="seal" aria-hidden="true">拆解</div>
+      <div class="brand-txt">
+        <h1>汉字拆解 · 部件图谱 <span class="ver">v6 · CHISE</span></h1>
+        <p>URL 传参 <code>?ch=字</code> 查看该字的结构、部件、拆解层级与部件五行</p>
+      </div>
+    </div>
+    <div class="search">
+      <input id="q" type="text" maxlength="6" placeholder="输入汉字，回车" autocomplete="off" spellcheck="false">
+      <button id="go" type="button">查看</button>
+    </div>
+  </header>
+  <main id="stage" class="stage"></main>
+  <footer class="foot">
+    数据源：汉字拆解递归结果（CHISE 表意文字描述序列字库）· 按 Unicode 编码前两位切成 82 个分片，页面只加载目标字所在的分片<br>
+    部件按字库字形显示（如 辶/氵/忄），悬停可看部首本字；字库中的其他写法见「全部拆法」。部件五行取自部件五行分组表；个别生僻部件形态暂未归入五行，显示为「待定」
+  </footer>
+</div>
+<script>
+(function(){
+  "use strict";
+  var main = document.getElementById('stage');
+
+  /* ---------- 工具 ---------- */
+  function el(tag, cls, txt){
+    var e = document.createElement(tag);
+    if(cls) e.className = cls;
+    if(txt != null) e.textContent = txt;
+    return e;
+  }
+  function codeOf(ch){
+    var cp = ch.codePointAt(0);
+    return cp.toString(16).toUpperCase().padStart(4,'0');
+  }
+  function charOf(code){
+    try{ return String.fromCodePoint(parseInt(code,16)); }catch(e){ return ''; }
+  }
+  function resolve(raw){
+    raw = String(raw == null ? '' : raw).trim();
+    if(!raw) return null;
+    if(/^(?:[Uu]\+?)?[0-9A-Fa-f]{2,8}$/.test(raw)){
+      var code = raw.replace(/^[Uu]\+?/,'').toUpperCase().padStart(4,'0');
+      var c = charOf(code);
+      if(c) return {code:code, char:c};
+    }
+    var ch = Array.from(raw)[0];
+    if(!ch) return null;
+    return {code:codeOf(ch), char:ch};
+  }
+  function parseTarget(){
+    var p = new URLSearchParams(location.search);
+    var raw = p.get('ch') || p.get('char') || p.get('c') || '';
+    if(!raw && location.hash) raw = decodeURIComponent(location.hash.replace(/^#/,''));
+    return resolve(raw);
+  }
+
+  /* ---------- 按需加载 ---------- */
+  var loaded = {};
+  function loadScript(src){
+    if(loaded[src]) return loaded[src];
+    loaded[src] = new Promise(function(res, rej){
+      var s = document.createElement('script');
+      s.src = src;
+      s.onload = function(){ res(); };
+      s.onerror = function(){ rej(new Error(src)); };
+      document.head.appendChild(s);
+    });
+    return loaded[src];
+  }
+  function getMeta(){
+    if(window.__HZM__) return Promise.resolve(window.__HZM__);
+    return loadScript('data/meta.js').then(function(){
+      return window.__HZM__ || {abbr:{}, cm:{}, ps:{}};
+    }).catch(function(){ return {abbr:{}, cm:{}, ps:{}}; });
+  }
+
+  /* ---------- 偏旁本字提示：现代偏旁写法 → 对应的部首本字 ---------- */
+  var RADICAL_ORIGIN = {
+    '氵':'水（三点水本作「水」）','冫':'冰（两点水本作「冰」）',
+    '扌':'手（提手旁本作「手」）','亻':'人（单人旁本作「人」）',
+    '忄':'心（竖心旁本作「心」）','讠':'言（言字旁本作「言」）','訁':'言（繁体言旁本作「言」）',
+    '纟':'糸（绞丝旁本作「糸」）','糹':'糸（繁体绞丝本作「糸」）',
+    '钅':'金（金字旁本作「金」）','釒':'金（繁体金旁本作「金」）',
+    '辶':'辵（走之旁本作「辵」，chuò）','艹':'艸（草字头本作「艸」）',
+    '灬':'火（四点底本作「火」）','犭':'犬（反犬旁本作「犬」）',
+    '刂':'刀（立刀旁本作「刀」）','衤':'衣（衣字旁本作「衣」）','礻':'示（示字旁本作「示」）',
+    '牜':'牛（牛字旁本作「牛」）','爫':'爪（爪字头本作「爪」）',
+    '饣':'食（食字旁本作「食」）','飠':'食（繁体食旁本作「食」）',
+    '疒':'病（病字旁本作「病」，nè）','虍':'虎（虎字头本作「虎」）',
+    '罒':'网（四字头本作「网」）','覀':'西（西字头本作「西」）',
+    '肀':'聿（本作「聿」，yù）','㔾':'卩（本作「卩」，jié）'
+  };
+  function originTitle(ch){
+    var tip = RADICAL_ORIGIN[ch];
+    return tip ? ('偏旁「' + ch + '」' + tip.slice(tip.indexOf('（'))) : '';
+  }
+
+  /* ---------- 部件五行 ---------- */
+  var WX_ORDER = ['木','火','土','金','水','待定'];
+  var WX_COLOR = {'木':'var(--wx-mu)','火':'var(--wx-huo)','土':'var(--wx-tu)','金':'var(--wx-jin)','水':'var(--wx-shui)','待定':'var(--wx-none)'};
+  var WX_MAP = {};
+  function buildWx(groups){
+    WX_MAP = {};
+    if(!groups) return;
+    WX_ORDER.forEach(function(g){
+      var s = groups[g] || '';
+      Array.from(s).forEach(function(c){ if(!(c in WX_MAP)) WX_MAP[c] = g; });
+    });
+  }
+  function wxOf(ch){ return (WX_MAP[ch] || '').trim() || '待定'; }
+  function wxColor(ch){ return WX_COLOR[wxOf(ch)] || 'var(--wx-none)'; }
+  function partBox(name, cls, cntText){
+    var s = el('span', cls);
+    s.style.setProperty('--wxc', wxColor(name));
+    var tip = originTitle(name);
+    if(tip) s.title = tip;
+    s.appendChild(el('span','g', name));
+    var w = el('span','w', wxOf(name));
+    w.style.setProperty('--wxc', wxColor(name));
+    s.appendChild(w);
+    if(cntText != null){
+      var i = el('i','cnt', cntText);
+      s.appendChild(i);
+    }
+    return s;
+  }
+  function getWuxing(){
+    if(window.__HZW__){ buildWx(window.__HZW__); return Promise.resolve(); }
+    return loadScript('data/wuxing.js').then(function(){
+      buildWx(window.__HZW__ || {});
+    }).catch(function(){ buildWx({}); });
+  }
+
+  function getRecord(pre, code){
+    var ready = (window.__HZD__ && window.__HZD__[pre])
+      ? Promise.resolve()
+      : loadScript('data/' + pre + '.js').catch(function(){ return null; });
+    return ready.then(function(){
+      var shard = window.__HZD__ && window.__HZD__[pre];
+      return shard ? (shard[code] || null) : null;
+    });
+  }
+
+  /* ---------- 小构件 ---------- */
+  function sectionTitle(title, countText){
+    var h = el('h2','sec');
+    h.appendChild(el('i'));
+    h.appendChild(el('span', null, title));
+    h.appendChild(el('b','rule'));
+    if(countText) h.appendChild(el('span','n', countText));
+    return h;
+  }
+  function uniqCount(arr){
+    var map = new Map();
+    arr.forEach(function(x){ map.set(x,(map.get(x)||0)+1); });
+    return Array.from(map.entries());
+  }
+  function normStruct(meta, s){
+    if(!s || s === 'null') return '未知结构';
+    return (meta.cm && meta.cm[s]) || s;
+  }
+  function treeDepth(node){
+    if(typeof node === 'string') return 0;
+    var kids = node[1] || [];
+    if(!kids.length) return 1;
+    return 1 + Math.max.apply(null, kids.map(treeDepth));
+  }
+  function renderTree(node, isRoot){
+    var leaf = (typeof node === 'string');
+    var wrap = el('div','node');
+    if(leaf){
+      wrap.appendChild(chipOf(node, 'chip leaf'));
+      return wrap;
+    }
+    var name = node[0];
+    var kids = node[1] || [];
+    wrap.appendChild(chipOf(name, 'chip' + (isRoot ? ' root' : '')));
+    if(kids.length){
+      var box = el('div','kids');
+      kids.forEach(function(k){ box.appendChild(renderTree(k, false)); });
+      wrap.appendChild(box);
+    }
+    return wrap;
+  }
+  function chipOf(name, cls){
+    var s = el('span', cls);
+    s.appendChild(el('span','g', name));
+    if(Array.from(name).length === 1 && cls.indexOf('root') < 0){
+      var w = el('span','w', wxOf(name));
+      w.style.setProperty('--wxc', wxColor(name));
+      s.style.setProperty('--wxc', wxColor(name));
+      s.appendChild(w);
+    }
+    return s;
+  }
+  /* ---------- 渲染 ---------- */
+  function setStage(html){
+    main.innerHTML = '';
+    main.className = 'stage';
+  }
+  function renderLoading(ch){
+    setStage();
+    main.appendChild(el('div','loading','正在加载「' + ch + '」的拆解数据…'));
+  }
+  function renderEmpty(){
+    setStage();
+    var hero = el('div','hero');
+    hero.appendChild(el('div','big','汉字拆解 · 部件图谱'));
+    var h = el('p','hint');
+    h.innerHTML = '在网址后加上 <code>?ch=字</code> 直接查看该字，例如 <code>?ch=想</code>；也可以点击下面的例字。';
+    hero.appendChild(h);
+    var box = el('div','samples');
+    ['明','森','想','谢','赢','湖','鑫','国','远','好','休','林','街','花','意'].forEach(function(ch){
+      var b = el('button','sample',ch);
+      b.type = 'button';
+      b.addEventListener('click', function(){ goto(ch); });
+      box.appendChild(b);
+    });
+    hero.appendChild(box);
+    main.appendChild(hero);
+  }
+  function renderNotice(target){
+    setStage();
+    var w = el('div','notice');
+    w.appendChild(el('div','big', target.char || '?'));
+    var h = el('p','hint','字库中暂未收录「' + (target.char || target.code) + '」（U+' + target.code +
+      '）的拆解数据。本数据覆盖 U+4E00–U+9FA5 共 14809 个常用汉字。');
+    w.appendChild(h);
+    main.appendChild(w);
+  }
+  function renderStage(target, meta, rec){
+    setStage();
+
+    /* 左：字卡 */
+    var card = el('div','glyph-card');
+    var tian = el('div','tian');
+    tian.appendChild(el('div','glyph', target.char));
+    card.appendChild(tian);
+
+    var metaRow = el('div','glyph-meta');
+    metaRow.appendChild(el('span','tag', normStruct(meta, rec.s)));
+    metaRow.appendChild(el('span','code','U+' + target.code));
+    card.appendChild(metaRow);
+
+    var row2 = el('div','mini-row');
+    var copy = el('button','mini','⧉ 复制本页链接');
+    copy.type = 'button';
+    copy.addEventListener('click', copyLink);
+    row2.appendChild(copy);
+    card.appendChild(row2);
+    main.appendChild(card);
+
+    /* 右：部件与层级 */
+    var panel = el('div','panel');
+    var p = rec.p || [];
+    var b = rec.b || [];
+
+    /* 一级部件 */
+    var c1 = el('div','card');
+    c1.appendChild(sectionTitle('一级部件', p.length ? p.length + ' 个' : ''));
+    if(p.length){
+      var box1 = el('div','parts');
+      p.forEach(function(ch){ box1.appendChild(partBox(ch, 'part')); });
+      c1.appendChild(box1);
+    } else {
+      c1.appendChild(el('p','hint','该字在字库中未给出可拆部件，通常为独体字或笔画字，本身即最小单元。'));
+    }
+    panel.appendChild(c1);
+
+    /* 基础部件（去重，递归到底） */
+    var c2 = el('div','card');
+    var uq = uniqCount(b);
+    c2.appendChild(sectionTitle('基础部件（去重）', b.length ? '共 ' + b.length + ' 个，去重后 ' + uq.length + ' 种' : ''));
+    if(uq.length){
+      var box2 = el('div','parts');
+      uq.forEach(function(pair){
+        box2.appendChild(partBox(pair[0], 'part sm base', pair[1] > 1 ? '×' + pair[1] : null));
+      });
+      c2.appendChild(box2);
+    } else {
+      c2.appendChild(el('p','hint','未记录基础部件。'));
+    }
+    panel.appendChild(c2);
+
+    /* 拆解层级 */
+    var c3 = el('div','card');
+    c3.appendChild(sectionTitle('拆解层级', rec.t ? '最深 ' + treeDepth(rec.t) + ' 层' : ''));
+    if(rec.t){
+      var tree = el('div','tree');
+      tree.appendChild(renderTree(rec.t, true));
+      c3.appendChild(tree);
+    } else {
+      c3.appendChild(el('p','hint','未记录递归树，可用上方一级部件查看。'));
+    }
+    panel.appendChild(c3);
+
+    /* 其它拆法（若与一级部件不同） */
+    var a = rec.a || null;
+    if(a && a.length){
+      var same = a.length === 1 && JSON.stringify(a[0]) === JSON.stringify(p);
+      if(!same){
+        var c4 = el('div','card');
+        c4.appendChild(sectionTitle('字库中的全部拆法', a.length + ' 种'));
+        a.forEach(function(one){
+          var box = el('div','parts');
+          one.forEach(function(ch){ box.appendChild(partBox(ch, 'part sm')); });
+          c4.appendChild(box);
+        });
+        panel.appendChild(c4);
+      }
+    }
+
+    main.appendChild(panel);
+  }
+
+  /* ---------- 导航 ---------- */
+  function goto(ch){
+    var url = new URL(location.href);
+    url.search = '?ch=' + encodeURIComponent(ch);
+    url.hash = '';
+    history.pushState({}, '', url);
+    boot();
+  }
+  function copyLink(){
+    var text = location.href;
+    function done(ok){ alert(ok ? '链接已复制：' + text : '请手动复制：' + text); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ done(true); }, function(){ done(false); });
+    } else { done(false); }
+  }
+  function boot(){
+    var target = parseTarget();
+    if(!target){ document.title = '汉字拆解 · 部件图谱'; renderEmpty(); return; }
+    document.title = target.char + ' · 汉字拆解';
+    renderLoading(target.char);
+    getMeta().then(function(meta){
+      var pre = target.code.slice(0,2);
+      return getRecord(pre, target.code).then(function(rec){
+        if(!rec){ renderNotice(target); return; }
+        return getWuxing().then(function(){ renderStage(target, meta, rec); });
+      });
+    });
+  }
+
+  /* ---------- 交互 ---------- */
+  var input = document.getElementById('q');
+  var btn = document.getElementById('go');
+  function doSearch(){
+    var t = resolve(input.value);
+    if(!t){ input.focus(); return; }
+    input.value = '';
+    goto(t.char);
+  }
+  btn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  window.addEventListener('popstate', boot);
+
+  boot();
+})();
+</script>
+</body>
+</html>
